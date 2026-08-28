@@ -11,7 +11,28 @@
 </head>
 
 <body>
-    <div id="root"></div>
+    <div id="root">
+        <main class="boot-screen" aria-live="polite">
+            <span class="boot-seal">幽</span>
+            <strong>幽墟秘境</strong>
+            <small class="boot-status">秘境载入中</small>
+            <i aria-hidden="true"></i>
+            <button class="boot-retry" type="button">重新载入</button>
+        </main>
+    </div>
+    <script>
+        window.setTimeout(function () {
+            var boot = document.querySelector('.boot-screen');
+            if (!boot || document.querySelector('.game-shell')) return;
+            boot.classList.add('stalled');
+            boot.querySelector('.boot-status').textContent = '连接中断，请重新载入';
+            boot.querySelector('.boot-retry').addEventListener('click', function () {
+                var next = new URL(window.location.href);
+                next.searchParams.set('reload', Date.now().toString());
+                window.location.replace(next.toString());
+            });
+        }, 8000);
+    </script>
 
 </body>
 </html>
