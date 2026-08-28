@@ -45,6 +45,7 @@ button:disabled { cursor: not-allowed; opacity: 0.38; }
 }
 #game-container, #game-container canvas { position: absolute; inset: 0; width: 100% !important; height: 100% !important; }
 #game-container canvas { object-fit: contain; }
+.phaser-loading-backdrop { position: absolute; inset: 0; background: #08100e; }
 .screen-texture { position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.62); z-index: 2; }
 .ui-screen, .run-layer, .global-overlay { position: absolute; inset: 0; z-index: 4; }
 .ui-screen { pointer-events: auto; }
