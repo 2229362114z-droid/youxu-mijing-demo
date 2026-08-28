@@ -104,9 +104,9 @@ button:disabled { cursor: not-allowed; opacity: 0.38; }
 .segmented { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; padding: 3px; background: #0c1512; border: 1px solid var(--line); }
 .segmented button, .mini-segmented button { min-height: 38px; background: transparent; color: #7e9187; }
 .segmented button.active, .mini-segmented button.active { background: #284638; color: #c9ead8; }
-.risk-note { display: flex; align-items: center; gap: 6px; margin-top: 10px; font-size: 11px; color: #93a197; }
-.risk-note svg { color: var(--gold); }
-.risk-note span:nth-of-type(1) { margin-right: 8px; }
+.risk-note { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-top: 10px; font-size: 11px; color: #a9b7ae; }
+.risk-note span { min-width: 0; display: flex; align-items: center; gap: 5px; padding: 6px 8px; background: #0b1411; border: 1px solid #24342d; white-space: nowrap; }
+.risk-note svg { flex: 0 0 auto; color: var(--gold); }
 .compact-options { border-top: 1px solid var(--line); }
 .option-line { min-height: 72px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); }
 .option-line > span { display: grid; grid-template-columns: 28px auto; align-items: center; column-gap: 8px; }
